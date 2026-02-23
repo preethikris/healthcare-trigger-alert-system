@@ -1,1 +1,1 @@
-# healthcare-trigger-alert-system
+Healthcare Trigger Alert System using SQL and Twilio
